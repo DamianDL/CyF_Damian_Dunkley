@@ -1,0 +1,10 @@
+img {
+  width: 250px;   /* set desired width */
+  height: auto;  /* set desired height */
+  
+}
+
+.skyline {
+  display:flex; 
+  justify-content:center;
+}
